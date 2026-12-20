@@ -1,16 +1,27 @@
 @import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
- 
+
+* {
+    box-sizing: border-box;
+}
+
 body {
+    margin: 0;
+    padding: 6px 20px 6px 170px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
     background-color: #daa85a;
     color: #362307;
     font-family: 'Goudy Bookletter 1911', serif;
     text-align: center;
-    header h1,
-    header p,
-    footer p {
-        margin: 4px 0;
-    }
-    padding: 6px 20px 6px 170px;
+}
+
+header h1,
+header p,
+footer p {
+    margin: 4px 0;
 }
 
 .drawer {
@@ -33,7 +44,7 @@ aside {
 aside h2 {
     margin: 0 0 12px;
 }
- 
+
 aside a {
     display: block;
     margin-top: 6px;
@@ -46,20 +57,6 @@ aside a {
 aside a:hover {
     background: #eedbb8;
     color: #362307;
-}
-
-body {
-    margin: 0;
-    padding: 6px 20px 6px 170px;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #daa85a;
-    color: #362307;
-    font-family: 'Goudy Bookletter 1911', serif;
-    text-align: center;
 }
 
 main {
@@ -81,14 +78,14 @@ section {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
 
-
 .notebook {
     width: 170px;
     height: 205px;
     margin: 0 auto;
+    padding: 34px 16px 20px 22px;
     background-color: #fff0c2;
     border-left: 6px solid #976123;
-    padding: 34px 16px 20px 22px;
+    transform: rotate(-3deg);
     box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
 }
 
