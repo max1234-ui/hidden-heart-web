@@ -161,3 +161,20 @@ figcaption {
     font-weight: bold;
     font-size: 0.8rem;
 }
+#top-drawer:hover {
+    transform: translateY(-135px);
+    transition: transform 0.4s ease;
+}
+
+#left-drawer {
+    top: 25px;
+    left: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 30px;
+    padding-right: 32px;
+}
+
+#left-drawer:hover {
+    transform: translateX(-165px);
+}
