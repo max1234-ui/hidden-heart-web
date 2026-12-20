@@ -179,3 +179,28 @@ figcaption {
     font-weight: bold;
     font-size: 0.8rem;
 }
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 32px;
+    padding-right: 30px;
+}
+
+#right-drawer:hover {
+    transform: translateX(165px);
+}
+
+#bottom-drawer {
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-top: 32px;
+    padding-bottom: 30px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(135px);
+}
