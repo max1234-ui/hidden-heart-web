@@ -12,7 +12,7 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    background-color: #daa85a;
+    background-color: #e12;
     color: #362307;
     font-family: 'Goudy Bookletter 1911', serif;
     text-align: center;
@@ -30,7 +30,7 @@ aside {
     left: 0;
     width: 150px;
     height: 100vh;
-    background: #362307;
+    background: #6c6;
     color: #eedbb8;
     border-right: 4px solid #eedbb8;
     padding: 24px 14px;
@@ -68,7 +68,7 @@ section {
     width: 100%;
     height: 100%;
     padding-top: 24px;
-    background-color: #644413;
+    background-color: #6c6;
     background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
     border: 7px solid #362307;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
@@ -100,8 +100,8 @@ section {
     position: absolute;
     z-index: 1;
     padding: 10px;
-    background-color: #4a320d;
-    border: 4px solid #362307;
+    background-color: #e12;
+    border: 4px solid #1fc;
     box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.45);
     transition: transform 0.4s ease;
 }
